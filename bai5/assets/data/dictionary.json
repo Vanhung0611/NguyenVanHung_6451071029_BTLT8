@@ -1,0 +1,17 @@
+[
+  { "word": "apple", "meaning": "quả táo" },
+  { "word": "banana", "meaning": "quả chuối" },
+  { "word": "book", "meaning": "cuốn sách" },
+  { "word": "car", "meaning": "xe ô tô" },
+  { "word": "cat", "meaning": "con mèo" },
+  { "word": "dog", "meaning": "con chó" },
+  { "word": "elephant", "meaning": "con voi" },
+  { "word": "flower", "meaning": "bông hoa" },
+  { "word": "house", "meaning": "ngôi nhà" },
+  { "word": "love", "meaning": "tình yêu" },
+  { "word": "moon", "meaning": "mặt trăng" },
+  { "word": "river", "meaning": "con sông" },
+  { "word": "school", "meaning": "trường học" },
+  { "word": "sun", "meaning": "mặt trời" },
+  { "word": "water", "meaning": "nước" }
+]
